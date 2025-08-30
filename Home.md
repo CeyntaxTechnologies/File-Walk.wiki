@@ -8,7 +8,7 @@ It automatically organizes files into folders based on file types, detects and r
 
 ---
 
-## ✨ Key Features
+## ✨ **Key Features**
 - **Smart File Organization** – Instantly organizes your files into folders based on file type.  
 - **Advanced File Search** – Find files by name or even search inside text files for matching content.  
 - **Duplicate Detection & Cleanup** – Identify and remove duplicate files to free up space.  
@@ -17,7 +17,7 @@ It automatically organizes files into folders based on file types, detects and r
 
 ---
 
-Usage
+**Usage**
 
 Launch the application and select the folder you want to organize or scan.
 
@@ -28,10 +28,10 @@ Run Duplicate Detection to identify and safely delete unnecessary copies.
 Use Advanced Search to quickly locate files by name or even by content inside text files.
 
 
-Developer Information
+**Developer Information**
 ***
 
-File Walk v1.0  developed by Dushshantha Rajkumar with the vision of creating a powerful yet lightweight file management tool.
+File Walk  developed by Dushshantha Rajkumar with the vision of creating a powerful yet lightweight file management tool.
 The project is maintained by Ceyntax Technologies, ensuring long-term support, updates, and improvements.
 
 www.ceyntax.com
