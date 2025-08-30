@@ -31,7 +31,7 @@ Use Advanced Search to quickly locate files by name or even by content inside te
 **Developer Information**
 ***
 
-File Walk  developed by Dushshantha Rajkumar with the vision of creating a powerful yet lightweight file management tool.
+File Walk  developed by Dushshantha Rajkumar to provide a simple yet powerful way to keep digital storage clean and organized.
 The project is maintained by Ceyntax Technologies, ensuring long-term support, updates, and improvements.
 
 www.ceyntax.com
